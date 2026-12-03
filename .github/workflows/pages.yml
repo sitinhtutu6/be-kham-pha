@@ -23,6 +23,7 @@ jobs:
       - name: Giải nén website
         run: |
           unzip -q Be-Kham-Pha-2.0-GitHub-Pages.zip -d _site
+          unzip -oq Be-Kham-Pha-2.1-Patch.zip -d _site
           test -f _site/index.html
 
       - uses: actions/upload-pages-artifact@v4
